@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "Multiplay-ehUz.aternos.me",
-    "port": 30188,
+    "ip": "144.31.46.12",
+    "port": 14703,
     "version": "26.2",
     "try-creative": false
   },
